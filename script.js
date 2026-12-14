@@ -1,6 +1,6 @@
 /* Add confirmed destinations here; empty values keep links inactive. */
 const SITE_LINKS = {
-  businesses: { martextiles: 'https://martextiles.com', telas: '', crisol: 'https://martinzuleta.github.io/martinzuleta/crisol/' },
+  businesses: { martextiles: 'https://martextiles.com', telas: 'https://martinzuleta.github.io/martinzuleta/telas/', crisol: 'https://martinzuleta.github.io/martinzuleta/crisol/' },
   contact: { whatsapp: 'https://wa.me/573015476628', instagram: '', linkedin: '' }
 };
 
