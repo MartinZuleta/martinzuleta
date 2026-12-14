@@ -1,7 +1,7 @@
 /* Add confirmed destinations here; empty values keep links inactive. */
 const SITE_LINKS = {
   businesses: { martextiles: '', telas: '', crisol: '' },
-  contact: { whatsapp: '', instagram: '', linkedin: '' }
+  contact: { whatsapp: 'https://wa.me/573015476628', instagram: '', linkedin: '' }
 };
 
 const isWebUrl = value => typeof value === 'string' && value.startsWith('https://');
